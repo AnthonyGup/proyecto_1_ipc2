@@ -22,7 +22,7 @@ public class ValidadorCongreso extends Validador {
     
     
     public void validarID(String id) throws ValidacionException, SQLException {
-        if (!esCodigoValido(id, "CON-", 12)) {
+        if (!esCodigoValido(id, "CON-", 8)) {
             throw new ValidacionException("El codigo no es correcto");
         }
         if (existeEsteRegistro(id, new CongresoDAO())) {

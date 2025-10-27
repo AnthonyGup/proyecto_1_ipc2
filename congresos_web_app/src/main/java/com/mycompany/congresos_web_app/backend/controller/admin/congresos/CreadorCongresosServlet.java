@@ -38,10 +38,15 @@ public class CreadorCongresosServlet extends HttpServlet {
         try {
             crearUsuario(request);
             request.setAttribute("mensaje", "Congreso creado exitosamente");
+            request.getRequestDispatcher("/Admin-congresos/creador-congresos.jsp").forward(request, response);
         } catch (ValidacionException ex) {
             request.setAttribute("mensaje", ex.getMessage());
+            request.getRequestDispatcher("/Admin-congresos/creador-congresos.jsp").forward(request, response);
+            ex.printStackTrace();
         } catch (SQLException ex) {
             request.setAttribute("error", ex.getMessage());
+            request.getRequestDispatcher("/Admin-congresos/creador-congresos.jsp").forward(request, response);
+            ex.printStackTrace();
         }
     }
     

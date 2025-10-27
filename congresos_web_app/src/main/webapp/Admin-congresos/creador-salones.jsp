@@ -20,7 +20,7 @@
 
                     <h4 class="mb-3">Crear nuevo salón</h4>
 
-                    <form action="CreadorSalonesServlet" method="post">
+                    <form action="${pageContext.servletContext.contextPath}/CreadorSalonesServlet" method="post">
 
                         <div class="mb-3">
                             <label for="salon" class="form-label">Nombre del salón</label>

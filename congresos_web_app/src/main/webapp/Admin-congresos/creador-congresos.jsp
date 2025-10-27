@@ -20,7 +20,7 @@
 
                     <h4 class="mb-3">Crear nuevo congreso</h4>
 
-                    <form action="CreadorCongresosServlet" method="post">
+                    <form action="${pageContext.request.contextPath}/CreadorCongresosServlet" method="post">
 
                         <!-- ID Congreso -->
                         <div class="mb-3">
